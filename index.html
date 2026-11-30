@@ -7403,8 +7403,9 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Git-&amp;-GitHub">Git &amp; GitHub<a class="anchor-link" href="#Git-&amp;-GitHub">¶</a></h1><p>2026 IM1003 Programming Design TA Workshop 陳竑齊 2026/12/3</p>
-<p>版本控制觀念與實作</p>
+<h1 id="Git-&amp;-GitHub">Git &amp; GitHub<a class="anchor-link" href="#Git-&amp;-GitHub">¶</a></h1><p>2026 IM1003 Programming Design TA Workshop</p>
+<p>版本控制觀念與實作 2026/12/03</p>
+<p>Author：資管四 陳竑齊</p>
 </div>
 </div>
 </div>
@@ -7427,7 +7428,7 @@ main {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="%E4%BD%95%E8%AC%82-%22%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%EF%BC%9F%22">何謂 "版本控制？"<a class="anchor-link" href="#%E4%BD%95%E8%AC%82-%22%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%EF%BC%9F%22">¶</a></h3><p>大家在寫程式的時候，會隨著開發的進度，不停改動程式碼</p>
-<p><img alt="" src="./image/1-s.png"/></p>
+<p><img alt="" src="./image/1.png"/></p>
 </div>
 </div>
 </div>
@@ -7438,7 +7439,7 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E4%B8%80%E5%80%8B%E5%B8%B8%E8%A6%8B%E7%9A%84-PD-%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%E5%9C%96">一個常見的 PD 作業流程圖<a class="anchor-link" href="#%E4%B8%80%E5%80%8B%E5%B8%B8%E8%A6%8B%E7%9A%84-PD-%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%E5%9C%96">¶</a></h3><p><img alt="" src="./out/diagram/1/1-s.png"/></p>
+<h3 id="%E4%B8%80%E5%80%8B%E5%B8%B8%E8%A6%8B%E7%9A%84-PD-%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%E5%9C%96">一個常見的 PD 作業流程圖<a class="anchor-link" href="#%E4%B8%80%E5%80%8B%E5%B8%B8%E8%A6%8B%E7%9A%84-PD-%E4%BD%9C%E6%A5%AD%E6%B5%81%E7%A8%8B%E5%9C%96">¶</a></h3><p><img alt="" src="./image/3.png"/></p>
 </div>
 </div>
 </div>
@@ -7449,11 +7450,13 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E7%82%BA%E4%BB%80%E9%BA%BC%E9%9C%80%E8%A6%81%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%EF%BC%9F">為什麼需要版本控制？<a class="anchor-link" href="#%E7%82%BA%E4%BB%80%E9%BA%BC%E9%9C%80%E8%A6%81%E7%89%88%E6%9C%AC%E6%8E%A7%E5%88%B6%EF%BC%9F">¶</a></h3><ul>
-<li>查看每一次修改的內容與原因</li>
-<li>找到以前可以正常執行的版本</li>
-<li>在不同分支試做功能，再整合成果</li>
-<li>與同學共享提交紀錄，協調程式修改</li>
+<h3 id="%E5%90%84%E7%A8%AE%E7%AE%A1%E7%90%86%E5%95%8F%E9%A1%8C">各種管理問題<a class="anchor-link" href="#%E5%90%84%E7%A8%AE%E7%AE%A1%E7%90%86%E5%95%8F%E9%A1%8C">¶</a></h3><ul>
+<li>如何維護第一到第七版程式？</li>
+<li>如何檢視第一到第七版程式的變化？</li>
+<li>如果電腦突然壞掉，怎麼拿回程式的備份？</li>
+<li>如果很多人一起寫一份大作業，怎麼紀錄每個人更改了哪些部分？</li>
+<li>如果很多人一起寫一份大作業，怎麼將大家更改的部分合起來？</li>
+<li>如果你的程式是一項賣錢的產品，如何自動把程式交貨到使用者手上？</li>
 </ul>
 </div>
 </div>
@@ -7492,11 +7495,11 @@ main {
 <tbody>
 <tr>
 <td>電腦上的版本控制工具</td>
-<td>網路上的 repo 託管與協作平台</td>
+<td>網路上的專案管理與協作平台</td>
 </tr>
 <tr>
 <td>commit、branch、merge</td>
-<td>遠端 repo、Pull Request、討論</td>
+<td>遠端 repo、發 issue、Pull Request、討論</td>
 </tr>
 <tr>
 <td>本機操作多半不需網路</td>
@@ -7504,7 +7507,7 @@ main {
 </tr>
 </tbody>
 </table>
-<p>Commit 完成後，還要 push 才會上傳。</p>
+<p>Commit 完成後，還要 push 才會上傳到 GitHub。</p>
 </div>
 </div>
 </div>
@@ -7517,7 +7520,7 @@ main {
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="%E4%BB%8A%E5%A4%A9%E6%9C%83%E5%81%9A%E4%BB%80%E9%BA%BC%EF%BC%9F">今天會做什麼？<a class="anchor-link" href="#%E4%BB%8A%E5%A4%A9%E6%9C%83%E5%81%9A%E4%BB%80%E9%BA%BC%EF%BC%9F">¶</a></h3><ol>
 <li>安裝 Git，設定你自己的身分</li>
-<li>Clone 我們提供的專案（以 GitHub 來說就是 repo 的意思）</li>
+<li>複製（clone）我們提供的專案（GitHub 裡的 repo）</li>
 <li>修改 C++ 程式並 commit（提交你的改動）</li>
 <li>建立 dev 分支、加入乘法功能、merge 回 main</li>
 <li>將成果 push 到自己的 GitHub repo</li>
@@ -7543,13 +7546,12 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E4%B8%8A%E8%AA%B2%E5%89%8D%E6%BA%96%E5%82%99">上課前準備<a class="anchor-link" href="#%E4%B8%8A%E8%AA%B2%E5%89%8D%E6%BA%96%E5%82%99">¶</a></h3><ul>
+<h3 id="%E4%B8%8A%E8%AA%B2%E5%89%8D%E6%BA%96%E5%82%99">上課前準備<a class="anchor-link" href="#%E4%B8%8A%E8%AA%B2%E5%89%8D%E6%BA%96%E5%82%99">¶</a></h3><p>確保你有以下的工具</p>
+<ul>
 <li>Git</li>
 <li>VS Code 或你慣用的編輯器</li>
-<li>Windows：Git Bash；macOS：Terminal</li>
 <li>GitHub 帳號（上傳成果時使用）</li>
 </ul>
-<p>C++ 編譯器沿用程設課環境；尚未裝好也能先做 Git 練習。</p>
 </div>
 </div>
 </div>
@@ -7565,9 +7567,10 @@ main {
 <li>一般使用預設選項，保留命令列 PATH 整合</li>
 <li>安裝後重新開啟 Git Bash 或 VS Code</li>
 </ol>
+<p>執行以下</p>
 <div class="highlight"><pre><span></span>git<span class="w"> </span>--version
 </pre></div>
-<p>看到 <code>git version</code> 開頭的版本號，就可以繼續。</p>
+<p>若看到 <code>git version</code> 開頭的版本號，就代表電腦讀到 git 了！</p>
 </div>
 </div>
 </div>
@@ -7579,7 +7582,7 @@ main {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="%E5%AE%89%E8%A3%9D-Git%EF%BC%9AmacOS-/-Linux">安裝 Git：macOS / Linux<a class="anchor-link" href="#%E5%AE%89%E8%A3%9D-Git%EF%BC%9AmacOS-/-Linux">¶</a></h3><p>macOS 先執行 <code>git --version</code>，若提示安裝開發工具，依提示完成。</p>
-<p>已有 Homebrew，也可以：</p>
+<p>有 Homebrew 的可以直接：</p>
 <div class="highlight"><pre><span></span>brew<span class="w"> </span>install<span class="w"> </span>git
 </pre></div>
 <p>Ubuntu / Debian：</p>
@@ -7596,7 +7599,7 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E8%A8%AD%E5%AE%9A%E4%BD%A0%E7%9A%84%E5%A7%93%E5%90%8D%E8%88%87-Email">設定你的姓名與 Email<a class="anchor-link" href="#%E8%A8%AD%E5%AE%9A%E4%BD%A0%E7%9A%84%E5%A7%93%E5%90%8D%E8%88%87-Email">¶</a></h3><p>換成自己的資料；這些資料會記錄在 commit 中。</p>
+<h3 id="%E8%A8%AD%E5%AE%9A%E4%BD%A0%E7%9A%84%E5%A7%93%E5%90%8D%E8%88%87-Email">設定你的姓名與 Email<a class="anchor-link" href="#%E8%A8%AD%E5%AE%9A%E4%BD%A0%E7%9A%84%E5%A7%93%E5%90%8D%E8%88%87-Email">¶</a></h3><p>換成自己的資料；這些資料會記錄在以後的 commit。</p>
 <div class="highlight"><pre><span></span>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.name<span class="w"> </span><span class="s2">"Your Name"</span>
 git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.email<span class="w"> </span><span class="s2">"you@example.com"</span>
 git<span class="w"> </span>config<span class="w"> </span>user.name
@@ -7612,24 +7615,9 @@ git<span class="w"> </span>config<span class="w"> </span>user.email
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E7%B5%82%E7%AB%AF%E6%A9%9F%E8%88%87%E8%B3%87%E6%96%99%E5%A4%BE">終端機與資料夾<a class="anchor-link" href="#%E7%B5%82%E7%AB%AF%E6%A9%9F%E8%88%87%E8%B3%87%E6%96%99%E5%A4%BE">¶</a></h3><div class="highlight"><pre><span></span><span class="nb">pwd</span><span class="w">          </span><span class="c1"># 目前所在位置</span>
-ls<span class="w">           </span><span class="c1"># 列出檔案</span>
-<span class="nb">cd</span><span class="w"> </span>資料夾名稱<span class="w">  </span><span class="c1"># 進入資料夾</span>
-<span class="nb">cd</span><span class="w"> </span>..<span class="w">        </span><span class="c1"># 回上一層</span>
-</pre></div>
-<p>後面的 Git 指令，都在 clone 出來的專案資料夾執行。
-Windows 請在 Git Bash 操作。</p>
-</div>
-</div>
-</div>
-</div></section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">下載課程資料<a class="anchor-link" href="#%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">¶</a></h3><p>到助教的<strong>練習 repo</strong>，從 Code → HTTPS 複製網址。</p>
+<h3 id="%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">下載課程資料<a class="anchor-link" href="#%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">¶</a></h3><p>到助教的<strong>練習 repo</strong>，從 Code → HTTPS 複製網址。
+在終端機（terminal）中輸入以下：
+註：請先自行選擇好你的終端機現在位於哪個位置</p>
 <div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/chennjustin/git-workshop-demo
 <span class="nb">cd</span><span class="w"> </span>git-workshop-demo
 </pre></div>
@@ -7654,13 +7642,9 @@ Windows 請在 Git Bash 操作。</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%B7%A5%E4%BD%9C%E7%9B%AE%E9%8C%84%E3%80%81%E6%9A%AB%E5%AD%98%E5%8D%80%E8%88%87%E6%8F%90%E4%BA%A4">工作目錄、暫存區與提交<a class="anchor-link" href="#%E5%B7%A5%E4%BD%9C%E7%9B%AE%E9%8C%84%E3%80%81%E6%9A%AB%E5%AD%98%E5%8D%80%E8%88%87%E6%8F%90%E4%BA%A4">¶</a></h3><ul>
-<li><strong>工作目錄</strong>：正在編輯的檔案</li>
-<li><strong>暫存區</strong>：準備放進下一次 commit 的內容</li>
-<li><strong>本機版本庫</strong>：已提交的版本紀錄</li>
-</ul>
-<p><code>git add main.cpp</code> 暫存這個檔案<strong>當下的內容</strong>。</p>
-<p><code>git commit</code> 記錄<strong>已暫存的內容</strong>，不會自動提交所有修改。</p>
+<h3 id="%E6%8C%87%E4%BB%A4%E5%80%91">指令們<a class="anchor-link" href="#%E6%8C%87%E4%BB%A4%E5%80%91">¶</a></h3><p><code>git add &lt;filename&gt; </code>或 <code>git add</code> . 會讓 git 追蹤<strong>該檔案的更動</strong>
+<code>git commit -m &lt;message&gt;</code> 會讓 git 紀錄所有檔案的變動，此次變動會以 message 標記</p>
+<p>註：<code>git commit</code> 不會讓程式提交到 GitHub 上，他只是在本機存下一個標記點。</p>
 </div>
 </div>
 </div>
@@ -7697,11 +7681,10 @@ Windows 請在 Git Bash 操作。</p>
 <div class="highlight"><pre><span></span><span class="cp">#include</span><span class="w"> </span><span class="cpf">&lt;iostream&gt;</span>
 
 <span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"Hello, Git!"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">endl</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"愛小傑，拿A+！"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">endl</span><span class="p">;</span>
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
 <span class="p">}</span>
 </pre></div>
-<p>練習 repo 的起始字串應為 <code>Hello, Git Workshop!</code>。</p>
 </div>
 </div>
 </div>
@@ -7717,7 +7700,6 @@ git<span class="w"> </span>diff
 </pre></div>
 <p><code>status</code> 顯示檔案狀態，<code>diff</code> 顯示尚未暫存的內容差異。</p>
 <p>差異中的 <code>-</code> 是舊內容，<code>+</code> 是新內容。</p>
-<p>若進入分頁畫面，按 <code>q</code> 離開。</p>
 </div>
 </div>
 </div>
@@ -7729,12 +7711,11 @@ git<span class="w"> </span>diff
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="%E8%A8%98%E9%8C%84%E8%AE%8A%E6%9B%B4">記錄變更<a class="anchor-link" href="#%E8%A8%98%E9%8C%84%E8%AE%8A%E6%9B%B4">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>add<span class="w"> </span>main.cpp
-git<span class="w"> </span>diff<span class="w"> </span>--staged
 git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Update greeting"</span>
-git<span class="w"> </span>status
 </pre></div>
-<p>檢查點：出現新的 commit，工作目錄恢復乾淨。</p>
-<p>Add 之後若再修改檔案，必須再次 add 才會包含最新內容。</p>
+<p>第一句指令紀錄 <code>main.cpp</code> 的更動
+第二句指令提交你所選取更動（也就是你 add 的那些檔案）</p>
+<p>註：Add 之後若再修改檔案，必須再次 add 才會包含最新內容。</p>
 </div>
 </div>
 </div>
@@ -7745,11 +7726,11 @@ git<span class="w"> </span>status
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E6%9F%A5%E7%9C%8B%E7%89%88%E6%9C%AC%E7%B4%80%E9%8C%84">查看版本紀錄<a class="anchor-link" href="#%E6%9F%A5%E7%9C%8B%E7%89%88%E6%9C%AC%E7%B4%80%E9%8C%84">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph<span class="w"> </span>--decorate<span class="w"> </span>--all
+<h3 id="%E6%9F%A5%E7%9C%8B%E7%89%88%E6%9C%AC%E7%B4%80%E9%8C%84">查看版本紀錄<a class="anchor-link" href="#%E6%9F%A5%E7%9C%8B%E7%89%88%E6%9C%AC%E7%B4%80%E9%8C%84">¶</a></h3><p>在 VS Code 左下角的 Source Control 應該會看到如下圖的 commit history。</p>
+<p>或是可以輸入以下指令查看提交紀錄：</p>
+<div class="highlight"><pre><span></span>git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph<span class="w"> </span>--decorate<span class="w"> </span>--all
 </pre></div>
-<p>每次 commit 都有識別用的雜湊值與提交訊息。</p>
-<p>也可以在 VS Code 的 Source Control 檢視歷史。</p>
-<p>每個人的 commit ID 都可能不同，不必與講師相同。</p>
+<p>每次 commit 都有識別用的雜湊值與你自己寫的提交訊息，所以和變數一樣，請好好記錄每一次改動做了什麼。</p>
 </div>
 </div>
 </div>
@@ -7771,11 +7752,11 @@ git<span class="w"> </span>status
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Branch-%E8%88%87-HEAD">Branch 與 HEAD<a class="anchor-link" href="#Branch-%E8%88%87-HEAD">¶</a></h3><p>Branch 是指向某個 commit 的名稱。</p>
+<h3 id="Branch">Branch<a class="anchor-link" href="#Branch">¶</a></h3><p>Branch 是一條分支，我們可以利用指令在分支之間切換。
+不同功能或是不同人的工作應該要在不同分支上實作</p>
 <ul>
-<li>建立分支時，新分支先指向目前版本</li>
-<li>在分支上 commit，該分支就往前移動</li>
-<li>HEAD 通常指向目前所在分支</li>
+<li>建立分支時，新分支先指向目前的 commit</li>
+<li>在 branch 上 commit 時，該分支就往前移動（不影響其他分支）</li>
 </ul>
 <p>我們保留 <code>main</code>，在 <code>dev</code> 分支開發乘法功能。</p>
 </div>
@@ -7788,13 +7769,13 @@ git<span class="w"> </span>status
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%AF%A6%E4%BD%9C%EF%BC%9A%E5%BB%BA%E7%AB%8B-dev-%E5%88%86%E6%94%AF">實作：建立 dev 分支<a class="anchor-link" href="#%E5%AF%A6%E4%BD%9C%EF%BC%9A%E5%BB%BA%E7%AB%8B-dev-%E5%88%86%E6%94%AF">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>-c<span class="w"> </span>dev
+<h3 id="%E5%AF%A6%E4%BD%9C%EF%BC%9A%E5%BB%BA%E7%AB%8B-dev-%E5%88%86%E6%94%AF">實作：建立 dev 分支<a class="anchor-link" href="#%E5%AF%A6%E4%BD%9C%EF%BC%9A%E5%BB%BA%E7%AB%8B-dev-%E5%88%86%E6%94%AF">¶</a></h3><p>指令們</p>
+<div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>-c<span class="w"> </span>dev
 git<span class="w"> </span>branch
-git<span class="w"> </span>status
 </pre></div>
 <p><code>switch -c</code> 同時建立並切換分支。</p>
-<p>檢查點：<code>git branch</code> 的星號在 <code>dev</code>。</p>
-<p>舊教材的 <code>git checkout -b dev</code> 是另一種寫法。</p>
+<p>檢查點：<code>git branch</code> 的星號現在位於在 <code>dev</code>。</p>
+<p><code>git checkout -b dev</code> 是另一種寫法。</p>
 </div>
 </div>
 </div>
@@ -7812,7 +7793,7 @@ git<span class="w"> </span>status
 <span class="p">}</span>
 
 <span class="kt">int</span><span class="w"> </span><span class="nf">main</span><span class="p">()</span><span class="w"> </span><span class="p">{</span>
-<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"Hello, Git!"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">endl</span><span class="p">;</span>
+<span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"哇哈哈哈哈哈"</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">endl</span><span class="p">;</span>
 <span class="w">    </span><span class="n">std</span><span class="o">::</span><span class="n">cout</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="s">"5 * 6 = "</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">multiply</span><span class="p">(</span><span class="mi">5</span><span class="p">,</span><span class="w"> </span><span class="mi">6</span><span class="p">)</span><span class="w"> </span><span class="o">&lt;&lt;</span><span class="w"> </span><span class="n">std</span><span class="o">::</span><span class="n">endl</span><span class="p">;</span>
 <span class="w">    </span><span class="k">return</span><span class="w"> </span><span class="mi">0</span><span class="p">;</span>
 <span class="p">}</span>
@@ -7827,13 +7808,10 @@ git<span class="w"> </span>status
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%9C%A8-dev-%E6%8F%90%E4%BA%A4%E5%8A%9F%E8%83%BD">在 dev 提交功能<a class="anchor-link" href="#%E5%9C%A8-dev-%E6%8F%90%E4%BA%A4%E5%8A%9F%E8%83%BD">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>diff
-git<span class="w"> </span>add<span class="w"> </span>main.cpp
+<h3 id="%E5%9C%A8-dev-%E6%8F%90%E4%BA%A4%E5%8A%9F%E8%83%BD">在 dev 提交功能<a class="anchor-link" href="#%E5%9C%A8-dev-%E6%8F%90%E4%BA%A4%E5%8A%9F%E8%83%BD">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>add<span class="w"> </span>main.cpp
 git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Add multiply function"</span>
-git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph<span class="w"> </span>--decorate<span class="w"> </span>--all
 </pre></div>
-<p>檢查點：<code>dev</code> 比 <code>main</code> 多一個 commit。</p>
-<p>若有編譯器，可用 <code>g++ main.cpp -o main</code> 與 <code>./main</code> 測試。</p>
+<p>看 git graph：<code>dev</code> 比 <code>main</code> 多一個 commit。</p>
 </div>
 </div>
 </div>
@@ -7844,13 +7822,9 @@ git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%88%87%E6%8F%9B%E5%88%86%E6%94%AF%EF%BC%8C%E8%A7%80%E5%AF%9F%E7%A8%8B%E5%BC%8F">切換分支，觀察程式<a class="anchor-link" href="#%E5%88%87%E6%8F%9B%E5%88%86%E6%94%AF%EF%BC%8C%E8%A7%80%E5%AF%9F%E7%A8%8B%E5%BC%8F">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>main
+<h3 id="%E5%88%87%E6%8F%9B%E5%88%86%E6%94%AF%E7%9C%8B%E7%9C%8B">切換分支看看<a class="anchor-link" href="#%E5%88%87%E6%8F%9B%E5%88%86%E6%94%AF%E7%9C%8B%E7%9C%8B">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>main
 </pre></div>
-<p>重新看 <code>main.cpp</code>：乘法函式還在嗎？</p>
-<div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>dev
-git<span class="w"> </span>switch<span class="w"> </span>main
-</pre></div>
-<p>先提交修改再切換。功能仍保留在 dev 的版本紀錄裡。</p>
+<p>重新看 <code>main.cpp</code>：乘法函式是否還在？</p>
 </div>
 </div>
 </div>
@@ -7861,13 +7835,13 @@ git<span class="w"> </span>switch<span class="w"> </span>main
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%90%88%E4%BD%B5%E5%88%86%E6%94%AF">合併分支<a class="anchor-link" href="#%E5%90%88%E4%BD%B5%E5%88%86%E6%94%AF">¶</a></h3><p>站在<strong>接收修改</strong>的分支，再合併另一個分支。</p>
+<h3 id="%E5%90%88%E4%BD%B5%E5%88%86%E6%94%AF">合併分支<a class="anchor-link" href="#%E5%90%88%E4%BD%B5%E5%88%86%E6%94%AF">¶</a></h3><p>站在**接收修改（main）**的分支，再合併另一個分支。</p>
 <div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>main
-git<span class="w"> </span>merge<span class="w"> </span>--ff-only<span class="w"> </span>dev
-git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>--graph<span class="w"> </span>--decorate<span class="w"> </span>--all
+git<span class="w"> </span>merge<span class="w">  </span>dev
 </pre></div>
+<p>第一句指令切換到 <code>main</code> 分支
+第二句指令將 <code>dev</code> 分支上的改動合併到 <code>main</code> 裡</p>
 <p>檢查點：main 也有乘法函式。</p>
-<p>Main 沒有額外提交，這次直接往前移動，稱為 <strong>fast-forward</strong>。</p>
 </div>
 </div>
 </div>
@@ -7878,49 +7852,8 @@ git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> 
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%85%A9%E6%A2%9D%E5%88%86%E6%94%AF%E5%90%84%E8%87%AA%E6%9C%89%E6%96%B0%E7%89%88%E6%9C%AC%E6%99%82">兩條分支各自有新版本時<a class="anchor-link" href="#%E5%85%A9%E6%A2%9D%E5%88%86%E6%94%AF%E5%90%84%E8%87%AA%E6%9C%89%E6%96%B0%E7%89%88%E6%9C%AC%E6%99%82">¶</a></h3><p><img alt="" src="./image/11.png"/></p>
-<p>Git 可以建立具有兩個父 commit 的 merge commit。</p>
-<p>若兩邊修改相同位置，可能需要人工處理衝突。</p>
-</div>
-</div>
-</div>
-</div></section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%BB%B6%E4%BC%B8%EF%BC%9A%E5%BB%BA%E7%AB%8B%E4%B8%80%E6%AC%A1%E8%A1%9D%E7%AA%81">延伸：建立一次衝突<a class="anchor-link" href="#%E5%BB%B6%E4%BC%B8%EF%BC%9A%E5%BB%BA%E7%AB%8B%E4%B8%80%E6%AC%A1%E8%A1%9D%E7%AA%81">¶</a></h3><p>先在 dev 將問候文字改為 <code>Hello, team!</code> 並存檔：</p>
-<div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>dev
-<span class="c1"># 修改問候文字並存檔</span>
-git<span class="w"> </span>add<span class="w"> </span>main.cpp
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Greet team"</span>
-</pre></div>
-<p>再回 main，將同一行改為 <code>Hello, class!</code> 並提交：</p>
-<div class="highlight"><pre><span></span>git<span class="w"> </span>switch<span class="w"> </span>main
-<span class="c1"># 修改同一行並存檔</span>
-git<span class="w"> </span>add<span class="w"> </span>main.cpp
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Greet class"</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div></section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E5%BB%B6%E4%BC%B8%EF%BC%9A%E8%A7%A3%E6%B1%BA%E8%A1%9D%E7%AA%81">延伸：解決衝突<a class="anchor-link" href="#%E5%BB%B6%E4%BC%B8%EF%BC%9A%E8%A7%A3%E6%B1%BA%E8%A1%9D%E7%AA%81">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>merge<span class="w"> </span>dev
-</pre></div>
-<p>開啟 <code>main.cpp</code>，選定最終內容，刪掉 <code>&lt;&lt;&lt;&lt;&lt;&lt;&lt;</code>、<code>=======</code>、<code>&gt;&gt;&gt;&gt;&gt;&gt;&gt;</code> 標記並存檔。</p>
-<div class="highlight"><pre><span></span>git<span class="w"> </span>add<span class="w"> </span>main.cpp
-git<span class="w"> </span>commit<span class="w"> </span>-m<span class="w"> </span><span class="s2">"Merge team greeting"</span>
-git<span class="w"> </span>status
-</pre></div>
-<p>檢查程式仍能運作。開始前工作目錄乾淨時，可用 <code>git merge --abort</code> 取消尚未完成的合併。</p>
+<h3 id="Merge-%E7%A4%BA%E6%84%8F%E5%9C%96">Merge 示意圖<a class="anchor-link" href="#Merge-%E7%A4%BA%E6%84%8F%E5%9C%96">¶</a></h3><p><img alt="" src="./image/11.png"/></p>
+<p>若兩邊修改相同位置，可能需要人工處理衝突，俗稱解 Conflict。</p>
 </div>
 </div>
 </div>
