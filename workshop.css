@@ -1,0 +1,16 @@
+/* Keep the original Reveal simple theme and notebook slide structure. */
+.reveal { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang TC", sans-serif; }
+.reveal h1, .reveal h2, .reveal h3 { font-family: inherit; font-weight: 500; }
+.reveal .jp-RenderedHTMLCommon { font-size: 26px; line-height: 1.6; }
+.reveal .jp-RenderedHTMLCommon h1 { font-size: 2.5em; }
+.reveal .jp-RenderedHTMLCommon h2 { font-size: 2em; }
+.reveal .jp-RenderedHTMLCommon h3 { font-size: 1.55em; margin-bottom: .8em; }
+.reveal .jp-RenderedHTMLCommon p { margin: .65em 0; }
+.reveal .jp-RenderedHTMLCommon li { margin: .3em 0; }
+.reveal .jp-RenderedHTMLCommon pre { font-size: 20px; line-height: 1.5; padding: 16px 20px; background: #f4f5f6; box-shadow: none; border: 1px solid #e3e6e9; }
+.reveal .jp-RenderedHTMLCommon pre code { max-height: none; font-size: inherit; white-space: pre-wrap; overflow-wrap: anywhere; }
+.reveal .jp-RenderedHTMLCommon img { max-height: 440px; max-width: 90%; object-fit: contain; margin: 10px auto; }
+.reveal .jp-RenderedHTMLCommon table { font-size: 24px; }
+.reveal .jp-InputPrompt, .reveal .jp-OutputPrompt { display: none; }
+.reveal .anchor-link { display: none; }
+.reveal .slide-number { font-size: 16px; background: #fff; color: #555; }
