@@ -7403,7 +7403,7 @@ main {
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="Git-&amp;-GitHub">Git &amp; GitHub<a class="anchor-link" href="#Git-&amp;-GitHub">¶</a></h1><p>2026 程式設計助教工作坊</p>
+<h1 id="Git-&amp;-GitHub">Git &amp; GitHub<a class="anchor-link" href="#Git-&amp;-GitHub">¶</a></h1><p>2026 IM1003 Programming Design TA Workshop 陳竑齊 2026/12/3</p>
 <p>版本控制觀念與實作</p>
 </div>
 </div>
@@ -7516,9 +7516,9 @@ main {
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 <h3 id="%E4%BB%8A%E5%A4%A9%E6%9C%83%E5%81%9A%E4%BB%80%E9%BA%BC%EF%BC%9F">今天會做什麼？<a class="anchor-link" href="#%E4%BB%8A%E5%A4%A9%E6%9C%83%E5%81%9A%E4%BB%80%E9%BA%BC%EF%BC%9F">¶</a></h3><ol>
-<li>安裝 Git，設定作者身分</li>
-<li>Clone 講師提供的獨立練習 repo</li>
-<li>修改 C++ 程式並 commit</li>
+<li>安裝 Git，設定你自己的身分</li>
+<li>Clone 我們提供的專案（以 GitHub 來說就是 repo 的意思）</li>
+<li>修改 C++ 程式並 commit（提交你的改動）</li>
 <li>建立 dev 分支、加入乘法功能、merge 回 main</li>
 <li>將成果 push 到自己的 GitHub repo</li>
 </ol>
@@ -7596,14 +7596,12 @@ sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> <
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E8%A8%AD%E5%AE%9A%E4%BD%9C%E8%80%85%E5%A7%93%E5%90%8D%E8%88%87-Email">設定作者姓名與 Email<a class="anchor-link" href="#%E8%A8%AD%E5%AE%9A%E4%BD%9C%E8%80%85%E5%A7%93%E5%90%8D%E8%88%87-Email">¶</a></h3><p>換成自己的資料；這些資料會記錄在 commit 中。</p>
+<h3 id="%E8%A8%AD%E5%AE%9A%E4%BD%A0%E7%9A%84%E5%A7%93%E5%90%8D%E8%88%87-Email">設定你的姓名與 Email<a class="anchor-link" href="#%E8%A8%AD%E5%AE%9A%E4%BD%A0%E7%9A%84%E5%A7%93%E5%90%8D%E8%88%87-Email">¶</a></h3><p>換成自己的資料；這些資料會記錄在 commit 中。</p>
 <div class="highlight"><pre><span></span>git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.name<span class="w"> </span><span class="s2">"Your Name"</span>
 git<span class="w"> </span>config<span class="w"> </span>--global<span class="w"> </span>user.email<span class="w"> </span><span class="s2">"you@example.com"</span>
 git<span class="w"> </span>config<span class="w"> </span>user.name
 git<span class="w"> </span>config<span class="w"> </span>user.email
 </pre></div>
-<p>這是提交者身分設定，GitHub 登入需另外完成。
-Email 可使用 GitHub 帳號設定中提供的 noreply 地址。</p>
 </div>
 </div>
 </div>
@@ -7631,32 +7629,10 @@ Windows 請在 Git Bash 操作。</p>
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">下載課程資料<a class="anchor-link" href="#%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">¶</a></h3><p>到講師的<strong>練習 repo</strong>，從 Code → HTTPS 複製網址。</p>
-<div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/TEACHER/git-workshop-lab.git
-<span class="nb">cd</span><span class="w"> </span>git-workshop-lab
+<h3 id="%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">下載課程資料<a class="anchor-link" href="#%E4%B8%8B%E8%BC%89%E8%AA%B2%E7%A8%8B%E8%B3%87%E6%96%99">¶</a></h3><p>到助教的<strong>練習 repo</strong>，從 Code → HTTPS 複製網址。</p>
+<div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/chennjustin/git-workshop-demo
+<span class="nb">cd</span><span class="w"> </span>git-workshop-demo
 </pre></div>
-<p><code>TEACHER</code> 請換成講師帳號，以課堂公告為準。</p>
-<p>這個練習 repo 與目前的「簡報教材 repo」是不同專案。</p>
-</div>
-</div>
-</div>
-</div></section><section>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="%E7%A2%BA%E8%AA%8D%E7%B7%B4%E7%BF%92%E8%B5%B7%E9%BB%9E">確認練習起點<a class="anchor-link" href="#%E7%A2%BA%E8%AA%8D%E7%B7%B4%E7%BF%92%E8%B5%B7%E9%BB%9E">¶</a></h3><div class="highlight"><pre><span></span>git<span class="w"> </span>status
-git<span class="w"> </span>branch<span class="w"> </span>--show-current
-git<span class="w"> </span>log<span class="w"> </span>--oneline<span class="w"> </span>-5
-git<span class="w"> </span>remote<span class="w"> </span>-v
-</pre></div>
-<ul>
-<li>目前分支為 <code>main</code>，工作目錄乾淨</li>
-<li>用編輯器開啟這個資料夾，找到 <code>main.cpp</code></li>
-<li>Clone 已帶回版本庫，不需要再執行 <code>git init</code></li>
-</ul>
 </div>
 </div>
 </div>
